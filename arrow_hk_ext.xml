@@ -5,6 +5,8 @@
           fetch="https://github.com/ArrowOS-HK"
           revision="refs/heads/arrow-13.1_ext" />
 
+  <remote name="kuroyae" fetch="https://github.com/kuroyae" />
+
   <remote  name="lineage"
            fetch="https://github.com/LineageOS" />
 
@@ -45,7 +47,7 @@
   <project path="external/tremolo" name="android_external_tremolo" remote="arrowos-hk-ext" />
   <remove-project name="android_frameworks_av" />
   <project path="frameworks/av" name="android_frameworks_av" remote="arrowos-hk-ext" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="arrowos-hk-ext" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="kuroyae" revision="refs/heads/arrow-13.1_ext-hidden" />
   <remove-project name="android_frameworks_native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="arrowos-hk-ext" />
   <remove-project name="android_frameworks_opt_telephony" />
@@ -63,14 +65,14 @@
   <remove-project name="platform/packages/apps/KeyChain" />
   <project path="packages/apps/KeyChain" name="android_packages_apps_KeyChain" remote="arrowos-hk-ext" />
   <remove-project name="android_packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="arrowos-hk-ext" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <remove-project name="android_packages_apps_ThemePicker" />
   <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="arrowos-hk-ext" />
   <remove-project name="platform/packages/apps/ManagedProvisioning" />
   <project path="packages/apps/ManagedProvisioning" name="android_packages_apps_ManagedProvisioning" remote="arrowos-hk-ext" />
   <remove-project name="android_packages_apps_Nfc" />
   <project path="packages/apps/Nfc" name="android_packages_apps_Nfc" remote="arrowos-hk-ext" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="arrowos-hk-ext" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="kuroyae" revision="refs/heads/arrow-13.1_ext-hidden" />
   <remove-project name="platform/packages/apps/TV" />
   <project path="packages/apps/TV" name="android_packages_apps_TV" remote="arrowos-hk-ext" />
   <remove-project name="platform/packages/apps/TvSettings" />
