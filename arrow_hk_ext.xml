@@ -51,7 +51,7 @@
   <remove-project name="android_frameworks_native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="arrowos-hk-ext" />
   <remove-project name="android_frameworks_opt_telephony" />
-  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="arrowos-hk-ext" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <remove-project name="android_hardware_interfaces" />
   <project path="hardware/interfaces" name="android_hardware_interfaces" remote="arrowos-hk-ext" />
   <remove-project name="platform/hardware/st/nfc" />
