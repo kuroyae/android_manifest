@@ -11,7 +11,7 @@
            fetch="https://github.com/LineageOS" />
 
   <remove-project name="android_bionic" />
-  <project path="bionic" name="android_bionic" remote="arrowos-hk-ext" />
+  <project path="bionic" name="android_bionic" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <remove-project name="android_build" />
   <project path="build/make" name="android_build" remote="arrowos-hk-ext">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
