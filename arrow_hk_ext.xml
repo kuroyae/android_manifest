@@ -47,7 +47,7 @@
   <project path="external/tremolo" name="android_external_tremolo" remote="arrowos-hk-ext" />
   <remove-project name="android_frameworks_av" />
   <project path="frameworks/av" name="android_frameworks_av" remote="arrowos-hk-ext" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="kuroyae" revision="refs/heads/arrow-13.1_ext-hidden" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <remove-project name="android_frameworks_native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="arrowos-hk-ext" />
   <remove-project name="android_frameworks_opt_telephony" />
