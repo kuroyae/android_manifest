@@ -46,7 +46,7 @@
   <remove-project name="platform/external/tremolo" />
   <project path="external/tremolo" name="android_external_tremolo" remote="arrowos-hk-ext" />
   <remove-project name="android_frameworks_av" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="arrowos-hk-ext" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <project path="frameworks/base" name="android_frameworks_base" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <remove-project name="android_frameworks_native" />
   <project path="frameworks/native" name="android_frameworks_native" remote="arrowos-hk-ext" />
@@ -117,7 +117,7 @@
   <project path="system/libufdt" name="android_system_libufdt" remote="arrowos-hk-ext" />
   <remove-project name="platform/system/nfc" />
   <project path="system/nfc" name="android_system_nfc" remote="arrowos-hk-ext" />
-  <project path="device/arrow/sepolicy" name="android_device_arrow_sepolicy" remote="arrowos-hk-ext" />
+  <project path="device/arrow/sepolicy" name="android_device_arrow_sepolicy" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="arrowos-hk-ext" />
   <project path="packages/apps/Sharpener" name="android_packages_apps_Sharpener" remote="kuroyae" revision="refs/heads/arrow-13.1_ext" />
   <remove-project name="platform/external/bouncycastle" />
